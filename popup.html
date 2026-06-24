@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enye Copy Paste</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1 class="title">Copy enye</h1>
+      <p class="subtitle">Click a character to copy it</p>
+
+      <div class="choices">
+        <button type="button" class="choice" data-char="Ñ" aria-label="Copy uppercase Ñ">
+          <span class="char">Ñ</span>
+          <span class="label">Uppercase</span>
+        </button>
+        <button type="button" class="choice" data-char="ñ" aria-label="Copy lowercase ñ">
+          <span class="char">ñ</span>
+          <span class="label">Lowercase</span>
+        </button>
+      </div>
+
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

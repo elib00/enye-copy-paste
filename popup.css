@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f8f6f3;
+  color: #1a1a1a;
+  min-width: 260px;
+}
+
+.popup {
+  padding: 16px;
+}
+
+.title {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 14px 10px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fff;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, transform 0.1s;
+}
+
+.choice:hover {
+  border-color: #c45c26;
+  background: #fffaf6;
+}
+
+.choice:active {
+  transform: scale(0.97);
+}
+
+.choice.copied {
+  border-color: #2d8a4e;
+  background: #f0faf3;
+}
+
+.char {
+  font-size: 36px;
+  line-height: 1;
+}
+
+.label {
+  font-size: 11px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.status {
+  min-height: 18px;
+  margin-top: 12px;
+  font-size: 12px;
+  color: #2d8a4e;
+  text-align: center;
+}
+
+.status.error {
+  color: #c0392b;
+}
