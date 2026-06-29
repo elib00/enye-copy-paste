@@ -3,7 +3,7 @@
   "name": "Enye Copy Paste",
   "version": "1.0.0",
   "description": "Quickly copy Ñ or ñ to your clipboard.",
-  "permissions": ["clipboardWrite"],
+  "permissions": ["clipboardWrite", "storage", "activeTab", "scripting"],
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
